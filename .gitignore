@@ -1,0 +1,12 @@
+.vscode/
+tmp/
+phpinfo.txt
+php.ini
+*.log
+*.sql
+# Keep schema.sql but ignore other .sql files? 
+# The user might want schema.sql for the database structure.
+!schema.sql
+# Windows
+Thumbs.db
+desktop.ini
